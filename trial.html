@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHADOWCLOUDS Hosting</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0a0a0f;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: linear-gradient(90deg, #250045, #3b0066);
+      box-shadow: 0 0 15px #6a0dad;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #b36bff;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #b36bff;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      text-align: center;
+      padding: 100px 20px;
+      background: url('https://wallpapercave.com/wp/wp12731587.jpg') center/cover no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(40, 0, 70, 0.55);
+      backdrop-filter: blur(1.5px);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: #b36bff;
+      text-shadow: 0 0 25px #b36bff;
+    }
+
+    .hero p {
+      margin: 20px 0;
+      font-size: 1.2rem;
+      color: #eee;
+    }
+
+    .hero button {
+      background-color: #b36bff;
+      color: #fff;
+      border: none;
+      padding: 12px 30px;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #6a0dad;
+    }
+
+    .hero button:hover {
+      background-color: #7a33cc;
+    }
+
+    /* PLANS SECTION */
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 60px;
+    }
+
+    .plan {
+      background-color: #13001f;
+      border: 1px solid #6a0dad;
+      border-radius: 12px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 0 15px #4a007f;
+      transition: 0.3s;
+    }
+
+    .plan:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px #b36bff;
+    }
+
+    .plan h2 {
+      color: #b36bff;
+      margin-bottom: 10px;
+    }
+
+    .plan p {
+      color: #ccc;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .plan .price {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+
+    .plan button {
+      background-color: #b36bff;
+      color: #fff;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .plan button:hover {
+      background-color: #7a33cc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: #0a0012;
+      border-top: 1px solid #4a007f;
+      color: #aaa;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero h1 {
+        font-size: 2.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SHADOWCLOUDS</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Plans</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Premium Minecraft Hosting</h1>
+      <p>Experience blazing-fast servers with real shader-like smoothness.</p>
+      <button>Get Started</button>
+    </div>
+  </section>
+
+  <section class="plans">
+    <div class="plan">
+      <h2>Starter</h2>
+      <p>Perfect for small friend groups.</p>
+      <div class="price">₹99 / month</div>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="plan">
+      <h2>Pro</h2>
+      <p>For medium-size Minecraft communities.</p>
+      <div class="price">₹249 / month</div>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="plan">
+      <h2>Ultra</h2>
+      <p>Powerful servers for big projects & SMPs.</p>
+      <div class="price">₹499 / month</div>
+      <button>Buy Now</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 SHADOWCLOUDS Hosting | All rights reserved.
+  </footer>
+
+</body>
+</html>
